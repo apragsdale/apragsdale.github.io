@@ -84,7 +84,7 @@ Nathan Anderson, PhD Student (graduated 2026) -- moved on to a postdoc with Yuva
 
 Nicholas Collier, Undergraduate and Post-Bac Researcher (2022-2026) -- moved on to pursue a PhD in Genetics at UW-Madison
 
-Gustavo Barroso, Postdoctoral Researcher (2022-2026)
+Gustavo Barroso, Postdoctoral Researcher (2022-2026) -- moved on to a postdoc position at the Paris Natural History Museum.
 
 Lloyd Kirk, Masters Student (2022-2025)
 
